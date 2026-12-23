@@ -62,7 +62,7 @@ public:
         sort(edges.begin(), edges.end());
         int mstCost = 0;
 
-        for(int i=0; i<edges.size(); i++){
+        for(size_t i=0; i<edges.size(); i++){
             Edge e=edges[i];
 
             int parU = find(e.u);
