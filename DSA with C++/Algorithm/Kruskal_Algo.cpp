@@ -12,7 +12,7 @@ public:
     }
 
     bool operator<(const Edge &other) const{
-        return this->wt < other->wt;
+        return this->wt < other.wt;
     }
 };
 
@@ -86,6 +86,8 @@ int main(){
     graph.addEdge(0,3,5);
     graph.addEdge(1,3,15);
     graph.addEdge(2,3,4);
+
+    graph.kruskal();
 
     return 0;
 }
